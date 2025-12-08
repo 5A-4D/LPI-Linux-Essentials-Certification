@@ -21,8 +21,6 @@ The Linux Essentials certification validates fundamental knowledge required to w
 5. **Security and File Permissions**
    - Users, groups, permissions, ownership, and basic security best practices
 
-The exam is typically 40 questions, multiple-choice and fill-in-the-blank, and focuses on hands-on familiarity more than deep administration.
-
 ---
 
 ## How I’ll Benefit
