@@ -36,4 +36,5 @@ Working toward this certification has been genuinely enjoyable. It pushed me to 
 ---
 
 ## Certificate:
-<img src="">
+<img width="914" height="703" alt="Linux Ess" src="https://github.com/user-attachments/assets/920150e2-c712-4b3e-86d4-ef36cc84a38a" />
+
